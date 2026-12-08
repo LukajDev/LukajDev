@@ -10,6 +10,10 @@ Sou formado em **Análise e Desenvolvimento de Sistemas** e estou me desenvolven
 - Estudos em computação em nuvem (AZ-900) e Power BI pelo SENAI
 - Atualmente ampliando minha experiência prática por meio de projetos
 
+## Objetivo
+
+Continuar aprofundando meus conhecimentos em desenvolvimento Full Stack e transformar o que aprendo em projetos práticos.
+
 ## Tecnologias
 
 Tenho contato com:
