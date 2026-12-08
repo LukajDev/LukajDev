@@ -1,43 +1,38 @@
 # Olá, eu sou o Lucas Ximenes 👋
 
-💻 Formado em Análise e Desenvolvimento de Sistemas
+Sou formado em **Análise e Desenvolvimento de Sistemas** e estou me desenvolvendo como **Desenvolvedor Full Stack**. Tenho interesse em criar aplicações úteis e aprender construindo projetos.
 
-🚀 Desenvolvedor Full Stack em formação
+📍 Ribeirão Preto – SP
 
-📍 Ribeirão Preto - SP
+## Sobre mim
 
-## 🧠 Sobre mim
+- Formação em Análise e Desenvolvimento de Sistemas
+- Estudos em computação em nuvem (AZ-900) e Power BI pelo SENAI
+- Atualmente ampliando minha experiência prática por meio de projetos
 
-## 🎓 Formação
+## Objetivo
 
-• 🎓 Tecnólogo em Análise e Desenvolvimento de Sistemas
+Continuar aprofundando meus conhecimentos em desenvolvimento Full Stack e transformar o que aprendo em projetos práticos.
 
-• 🎓SENAI – Computação em nuvem AZ-900 (05/2024 – 05/2025)
+## Tecnologias
 
-• 🎓SENAI – Microsoft Power BI (09/2024 – 09/2025)
+Tenho contato com:
 
-## 📈 Objetivo
+- **Desenvolvimento web:** HTML, CSS e JavaScript
+- **Programação:** Java e Python
+- **Dados:** SQL e MySQL
 
-## 📬 Contato
+## Projeto em destaque
 
-• 📩 E-mail: lucasximenes511@gmail.com
+### [Affinity Launcher](https://github.com/LukajDev/AffinityLauncher)
 
-• 💼 Linkedin: https://www.linkedin.com/in/lucas-rodrigues-ximenes-ba64b5231/
+Aplicativo para Windows que facilita iniciar programas com afinidade de CPU definida pelo usuário. O projeto usa C#, Windows Forms e integração com o Registro do Windows.
 
-## 🤖 Linguagens e Tecnologias
+## Formação complementar
 
-<div style="display: inline_block">
-  <img align="center" alt="HTML5" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
-  <img align="center" alt="CSS3" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
-  <img align="center" alt="JS" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
-  <img align="center" alt="Java" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
-  <img align="center" alt="Python" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
-  <img align="center" alt="SQL" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
-</div>
+- **SENAI – Computação em nuvem AZ-900** (mai. 2024 – mai. 2025)
+- **SENAI – Microsoft Power BI** (set. 2024 – set. 2025)
 
-## 📊 Estatísticas
+## Contato
 
-<div>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=LukajDev&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LukajDev&layout=compact&langs_count=7&theme=radical"/>
-</div>
+- [LinkedIn](https://www.linkedin.com/in/lucas-rodrigues-ximenes-ba64b5231/)
